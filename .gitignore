@@ -1,0 +1,14 @@
+# Binaries and build output
+/metrics
+*.exe
+*.test
+*.out
+
+# Go caches / coverage
+coverage.out
+cover.out
+
+# Editor and OS noise
+.idea/
+.vscode/
+.DS_Store
